@@ -1,50 +1,46 @@
 # Setting Up Vim
-<br>
 
-This only applies to Windows Users. <br/>
+## For Docker Users
 
-You can get the recommended .vimrc file [here](https://github.com/nus-cs2030/2021-s1/blob/master/.vimrc)
+Vim is already installed and configured in the container. Nothing else to do here.
 
-If you are a Mac User, you will most likely have Vim pre-installed. <br />
+## For Windows Users
 
-If you wish to have MacVim Installed (similar functionality to gVim), please refer to <a href="https://github.com/nus-cs2030/2021-s1/wiki/Setting-Up-MacVim">here</a>!
+At this stage we assume you have successfully installed WSL2. If not, please refer to 
 
-1. To download the vim installer, go to the link [here](https://www.vim.org/download.php)
+[Setting Up Unix For Windows](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Unix-For-Windows)
 
-![vimGuide01](https://user-images.githubusercontent.com/42912708/89702138-3b23fc00-d970-11ea-90ad-c595cbb6c446.png)
+before proceeding.
 
-2. Follow the instructions in the installer.
+Open up your WSL2 terminal and type the following command to install `vim`:
+```
+sudo apt-get install vim
+```
 
-![vimGuide02](https://user-images.githubusercontent.com/42912708/89702139-3bbc9280-d970-11ea-815f-1250db39fef1.png)
+## For Mac Users
 
-3. To check if you have vim installed, simple type `vim -version` on your terminal.
+At this stage we assume you have successfully installed homebrew. If not, please refer to 
 
-![vimGuide03](https://user-images.githubusercontent.com/42912708/89702136-395a3880-d970-11ea-8283-52803e8ee152.png)
+[Setting Up Unix For Mac](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Unix-For-Mac)
 
-## Working with .vimrc file
+before proceeding.
 
-After downloading the `.vimrc` file, 
+Open up your Terminal and type the following command to install `vim`:
+```
+brew install vim
+```
 
-For **Windows Users** if you have followed the other guides closely in installing Vim, proceed to 
+## Configuring .vimrc
 
-> C:\Users\\[WIN_USERNAME]\AppData\Local\Packages\CanonicalGroupLimited.Ubuntu18.04onWindows_79rhkp1fndgsc\LocalState\rootfs\home\\[UBUNTU_USERNAME]
+To configure vim, download the `.vimrc` file from our github repository.
+```bash
+git clone https://github.com/nus-cs2030/2122-s2.git
+```
+```bash
+cd 2122-s2
+```
 
-Alternatively, `Win-Key + R` and type in `%appdata%` (case insensitive), and navigate to the path above.
-
-From there, copy the downloaded `.vimrc` file and place it into the path (image below for reference).
-
-![image](https://user-images.githubusercontent.com/46486515/90246180-98371a80-de66-11ea-9b1c-630983b2f8a6.png)
-
-For **permissions denied** after executing `vim ~/.vimrc` (if you drag and drop the `.vimrc` file from this repository),
-
-Enter command `sudo chmod 777 ~/.vimrc` to give excess full access (Read, Write and Execute).
-
-If you encounter this error, `E488: Trailing characters: nocompatible^M` due to the line endings of Windows and Ubuntu being different **OR** copying and pasting from the `.vimrc` file in this repository into a self-created `.vimrc` file in your Ubuntu system,
-
-![image](https://user-images.githubusercontent.com/46486515/90246285-dcc2b600-de66-11ea-88b5-358187643c18.png)
-
-Proceed to perform these steps (in the Command Line):
-1. `vim ~/.vimrc`, press Enter to go into the Vim Editor
-2. `:w! ++ff=unix` this command changes the file's (.vimrc) format to `unix`.
-
-[Conversion of File Formats (Stack Overflow)](https://stackoverflow.com/questions/82726/convert-dos-line-endings-to-linux-line-endings-in-vim)
+Copy the `.vimrc` file to `~/.vimrc/` location:
+```bash
+cp .vimrc ~/.vimrc/
+```
