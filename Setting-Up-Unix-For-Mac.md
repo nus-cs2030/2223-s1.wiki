@@ -2,7 +2,7 @@
 
 Credits: [Unix Workshop AY2020/21](https://nus-unix-workshop.github.io/2021-s1/mac/)
 
-macOS is a Unix-based operating system. Not setup is required.
+macOS is a Unix-based operating system. No setup is required.
 
 To access the Unix command line interface, hit <kbd>F4</kbd> to access LaunchPad, and type `Terminal` followed by  <kbd>enter</kbd> .
 

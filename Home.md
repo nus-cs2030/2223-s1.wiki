@@ -52,8 +52,20 @@ For students not using docker, refer to the guide below to setup Java in your un
 
 -[Setting Up Java](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Java)
 
+### Setting up CheckStyle
+In CS2030, we are training you to be professional software programmers, which often includes following a specific coding style as dictated by the company that hires you. The CS2030 style guide is available at [our Java Style Guide wiki page](https://github.com/nus-cs2030/2122-s2/wiki/Java-Style-Guide), but since we are programmers, why not automate everything to save you time down the line? The `.vimrc` already configured `vim` to follow some of these guidelines, but your can more proactively check for style violations with this: 
+
+-[Setting Up CheckStyle](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-CheckStyle)
+
 ## Miscellaneous Guides
 
-To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Sunfire) to be able to set up as such. 
+To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Sunfire) to be able to set up as such.
+
+## On Academic Integrity
+Academic integrity is treated very seriously at NUS and any students found to have violated academic integrity will be put up for disciplinary actions. We know that CS2030 is a difficult module, but we hope that the learning gained will be valuable to you for life. Any form of cheating destroys all that learning opportunity for you and your classmates.
+
+- We encourage you to discuss design and concepts, but do not copy and paste code and submit as your own. 
+- Do not test the codecrunch submission system with someone else's code. It will be registered as an official submission of your own work and it violates academic integrity.
+- Do not put your solutions up to github or any public repository that can be indexed by search engine.
 
 If you have any questions, be sure to reach out on the github issues page!
