@@ -20,37 +20,40 @@ There are 3 parts of the Peer Learning Component, which takes up a certain perce
 
 They are:
 
-- 🗨️ Discussions done on our Github Forum 
+- 💭 Discussions done on our Github Forum 
 - 📖 Contribution to Github Wikis
+- 💬 Discussions and participations done in Lab
 
 </details>
 
-## Setting Up For CS2030
+## Development Environment
 
-Do follow these steps in the following order 
+### Using Dockers
+For this semester, we will be coding with Java 11 and vim, in a unix environment (time to get familiar with linux). For the labs, you will be coding in special SOC servers with everything pre-installed. For your personal practice at home, however, we recommend using the docker image provided by the course. It will contain everything you need to get started (you can skip "Setting up Unix" and "Setting up Java"). 
 
-### For Windows Users: 
+- [Setting Up Docker Desktop](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Docker-Desktop)
 
-1. [Setting Up Unix](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Unix-For-Windows)
+### Setting up Unix
+Alternatively, you can try setting up your own unix environment depending on your personal PC's OS.
+- [For Windows Users](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Unix-For-Windows)
+- [For Mac Users](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Unix-For-Mac)
 
-2. [Setting Up Java](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Java)
+We recommend Ubuntu 20.04 as the unix environment for CS2030. Since Linux is already a unix based OS, Linux users need not do anything to setup the unix environment.
 
-3. [Setting Up Checkstyle for Files](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Checkstyle)
+### Setting up Vim
+To write any programs (java, python, c), all you need is a text editor! An Integrated Development Environment (IDE) such as Visual Studio Code, Eclipse, or IntelliJ may help you configure everything properly for java code to build and run, but in CS2030 we want you to look "under the hood" to understand what is going on. Therefore programs will be written with `Vim`, which is a basic text editor for the most seasoned programmers.
 
-You can set up Vim on in your Ubuntu environment. Else, you can install it locally by following [this guide](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Vim)
+- [Setting Up Vim](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Vim)
 
-### For Mac Users: 
+### Setting up Java
+With Vim, you can now write Java code and save them as `.java` files. However, to run a Java program you will need to compile it to byte code, then to machine language. The Java Virtual Machine (JVM) will then run the compiled program. The CS2030 docker container will already have Java set up.
 
-1. [Setting Up Unix](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Unix-For-Mac)
+For students not using docker, refer to the guide below to setup Java in your unix environment:
 
-2. [Setting Up Java](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Java)
-
-3. [Setting Up Checkstyle for Files](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Checkstyle)
-
-**NOTE:** It is not necessary to download MacVim unless you require a Graphical User Interface (GUI). If you wish to do so, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-MacVim)
+-[Setting Up Java](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Java)
 
 ## Miscellaneous Guides
 
 To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Sunfire) to be able to set up as such. 
 
-Thank you and have a nice day!
+If you have any questions, be sure to reach out on the github issues page!
