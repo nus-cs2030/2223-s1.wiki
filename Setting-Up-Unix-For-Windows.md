@@ -12,6 +12,10 @@ CS1010, CS2030, CS2030S, and CS2040.
 
 ---
 
+## Prerequisites
+
+You must be running Windows 10 version 2004 and higher (Build 19041 and higher) or Windows 11.
+
 ## Running Powershell to install Ubuntu 
 
 1. Search Powershell and run as administrator
@@ -20,30 +24,10 @@ CS1010, CS2030, CS2030S, and CS2040.
 WSL on your windows Machine 
 
 ```powershell
-dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+wsl --install
 ```
 
-3. As WSL Version 2 is unstable at the moment, we will default
-to the usage of WSL Version 1 using the following command: 
-
-```powershell
-wsl --set-default-version 1
-```
-
-4. Following which, we can using the web to invoke a request to
-download the necessary `appx` file to download the package for 
-`wsl-ubuntu` 
-
-```powershell
-Invoke-WebRequest -Uri https://aka.ms/wsl-ubuntu-1804 -OutFile C:\Ubuntu.appx -UseBasicParsing
-```
-
-5. Once the installation is complete, run the following command
-to install this package 
-
-```powershell
-Add-AppxPackage C:\Ubuntu.appx
-```
+This is a single command that should install WSL and the Ubuntu distribution of Linux for you.
 
 ## Launching WSL
 

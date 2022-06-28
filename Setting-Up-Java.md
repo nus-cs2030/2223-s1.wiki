@@ -1,24 +1,15 @@
 # Setting Up Java
 
-We will be mainly using jdk-11 for CS2030!
+We will be mainly using jdk-17 for CS2030! For students using Docker, everything is installed and no further action is needed.
 
-## Steps (WSL)  
+## Steps (WSL and Linux)  
 
-
-1. Run the following command to download the following package 
-which contains the `.deb` file for `jdk-11.0.8` 
+Open WSL and run the following command
 
 ```
-wget -c https://builds.openlogic.com/downloadJDK/openlogic-openjdk/11.0.8%2B10/openlogic-openjdk-11.0.8%2B10-linux-x64-deb.deb
-```
-
-2. Install the package in order to have the Java Development 
-kit installed in your system. 
-
-```
-sudo apt install ./openlogic-openjdk-11.0.8+10-linux-x64-deb.deb
+sudo apt install openjdk-17-jdk
 ```
 
 ## Steps (MacOS)
 
-**TODO: Fill up the steps necessary for MacOS download.**
+You can download and install OpenJDK 17 directly from the installer at this [site](https://www.java.com/en/download/)
