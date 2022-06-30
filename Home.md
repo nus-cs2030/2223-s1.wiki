@@ -57,6 +57,16 @@ In CS2030, we are training you to be professional software programmers, which of
 
 -[Setting Up CheckStyle](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-CheckStyle)
 
+### Using the JDB Debugger
+Learning to program in a language is not just about knowing the syntax. You will also have to learn about how to debug your programs (because no matter how good you are, you will have bugs in your programs). While the compiler can catch compile errors for you, bugs that can pass compilation checks and run are more insidious.
+
+JDB is the debugging tool for java programs. You should learn how to use it to effectively do the following:
+1. Attach a debugging session to your class.
+2. Set a breakpoint in your code.
+3. Step through a debugging session and inspect variables.
+
+Refer to this site for an [in depth tutorial](https://www.tutorialspoint.com/jdb/jdb_quick_guide.htm). The workings of JDB will not be covered in lecture, but it will be useful for your project.
+
 ## Miscellaneous Guides
 
 To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Sunfire) to be able to set up as such.
@@ -68,4 +78,9 @@ Academic integrity is treated very seriously at NUS and any students found to ha
 - Do not test the codecrunch submission system with someone else's code. It will be registered as an official submission of your own work and it violates academic integrity.
 - Do not put your solutions up to github or any public repository that can be indexed by search engine.
 
-If you have any questions, be sure to reach out on the github issues page!
+## Final Note
+If you have any questions, be sure to reach out on the github issues page! There will be TAs and classmates to help. With that said, we encourage you to exhaust all the following options before posting a question:
+1. Google for the answer (This is an important skill).
+2. Experiment on your own. Many students ask questions like "Is it possible to do <functionality> with <java class>?". Well you can fire up Jshell and quickly test it out, or write a short program for it. Don't be afraid to code!
+
+If you are able to help a classmate, be sure to contribute to their learning as well. Explaining something to someone else is the best way to learn.
