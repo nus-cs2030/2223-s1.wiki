@@ -67,10 +67,6 @@ JDB is the debugging tool for java programs. You should learn how to use it to e
 
 Refer to this site for an [in depth tutorial](https://www.tutorialspoint.com/jdb/jdb_quick_guide.htm). The workings of JDB will not be covered in lecture, but it will be useful for your project.
 
-## Miscellaneous Guides
-
-To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Sunfire) to be able to set up as such.
-
 ## On Academic Integrity
 Academic integrity is treated very seriously at NUS and any students found to have violated academic integrity will be put up for disciplinary actions. We know that CS2030 is a difficult module, but we hope that the learning gained will be valuable to you for life. Any form of cheating destroys all that learning opportunity for you and your classmates.
 
