@@ -29,7 +29,7 @@ They are:
 ## Development Environment
 
 ### Using Dockers
-For this semester, we will be coding with Java 11 and vim, in a unix environment (time to get familiar with linux). For the labs, you will be coding in special SOC servers with everything pre-installed. For your personal practice at home, however, we recommend using the docker image provided by the course. It will contain everything you need to get started (you can skip "Setting up Unix" and "Setting up Java"). 
+For this semester, we will be coding with Java 17 and vim, in a unix environment. For the labs, you will be coding in special SOC servers with everything pre-installed. For your personal practice at home, however, we recommend using the docker image provided by the course. It will contain everything you need to get started (you can skip "Setting up Unix", "Setting up Vim", "Setting up Java"). 
 
 - [Setting Up Docker Desktop](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Docker-Desktop)
 
