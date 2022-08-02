@@ -33,25 +33,6 @@ For this semester, we will be coding with Java 17 and vim, in a unix environment
 
 - [Setting Up Docker Desktop](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Docker-Desktop)
 
-### Setting up Unix
-Alternatively, you can try setting up your own unix environment depending on your personal PC's OS.
-- [For Windows Users](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Unix-For-Windows)
-- [For Mac Users](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Unix-For-Mac)
-
-We recommend Ubuntu 20.04 as the unix environment for CS2030. Since Linux is already a unix based OS, Linux users need not do anything to setup the unix environment.
-
-### Setting up Vim
-To write any programs (java, python, c), all you need is a text editor! An Integrated Development Environment (IDE) such as Visual Studio Code, Eclipse, or IntelliJ may help you configure everything properly for java code to build and run, but in CS2030 we want you to look "under the hood" to understand what is going on. Therefore programs will be written with `Vim`, which is a basic text editor for the most seasoned programmers.
-
-- [Setting Up Vim](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Vim)
-
-### Setting up Java
-With Vim, you can now write Java code and save them as `.java` files. However, to run a Java program you will need to compile it to byte code, then to machine language. The Java Virtual Machine (JVM) will then run the compiled program. The CS2030 docker container will already have Java set up.
-
-For students not using docker, refer to the guide below to setup Java in your unix environment:
-
--[Setting Up Java](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-Java)
-
 ### Setting up CheckStyle
 In CS2030, we are training you to be professional software programmers, which often includes following a specific coding style as dictated by the company that hires you. The CS2030 style guide is available at [our Java Style Guide wiki page](https://github.com/nus-cs2030/2122-s2/wiki/Java-Style-Guide), but since we are programmers, why not automate everything to save you time down the line? The `.vimrc` already configured `vim` to follow some of these guidelines, but your can more proactively check for style violations with this: 
 
