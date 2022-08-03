@@ -48,7 +48,7 @@ Once your container is running, you can enter its unix environment by opening up
 docker exec -it -w /workspace CS2030 /bin/bash
 ```
 
-Once inside, you can fire up Vim or Jshell and start coding, or compile and run your code with `javac` and `java`. Remember to save your files to /workspace/ so you can access it from outside the container, ** or your work might be lost ** when the container stops.
+Once inside, you can fire up Vim or Jshell and start coding, or compile and run your code with `javac` and `java`. Remember to save your files to /workspace/ so you can access it from outside the container, **or your work might be lost** when the container stops.
 
 ## After Rebooting
 
