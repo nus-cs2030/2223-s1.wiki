@@ -30,7 +30,7 @@ Open up optional settings. You should see that you will need to name your contai
 
 Create a folder specially for storing CS2030 codes on your OS filesystem (anywhere you like), and use the 3 dots icon on the "Host Path" field to browse and select the folder you just created.
 
-Next type in `/workspace/` in the "Container Path" field.
+Next type in `/workspace` in the "Container Path" field.
 
 Your configuration should be something like this:
 
@@ -45,7 +45,7 @@ Click on "Run", and you should see the container running:
 Once your container is running, you can enter its unix environment by opening up a Command Prompt/Powershell, or Terminal (in Mac), and typing the following command:
 
 ```bash
-docker exec -it CS2030 /bin/bash
+docker exec -it -w /workspace CS2030 /bin/bash
 ```
 
 Once inside, you can fire up Vim or Jshell and start coding, or compile and run your code with `javac` and `java`. Remember to save your files to /workspace/ so you can access it from outside the container, ** or your work might be lost ** when the container stops.
