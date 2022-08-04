@@ -36,7 +36,7 @@ For this semester, we will be coding with Java 17 and vim, in a unix environment
 ### Setting up CheckStyle
 In CS2030, we are training you to be professional software programmers, which often includes following a specific coding style as dictated by the company that hires you. The CS2030 style guide is available at [our Java Style Guide wiki page](https://github.com/nus-cs2030/2122-s2/wiki/Java-Style-Guide), but since we are programmers, why not automate everything to save you time down the line? The `.vimrc` already configured `vim` to follow some of these guidelines, but your can more proactively check for style violations with this: 
 
--[Setting Up CheckStyle](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-CheckStyle)
+- [Setting Up CheckStyle](https://github.com/nus-cs2030/2223-s1/wiki/Setting-Up-CheckStyle)
 
 ### Using the JDB Debugger
 Learning to program in a language is not just about knowing the syntax. You will also have to learn about how to debug your programs (because no matter how good you are, you will have bugs in your programs). While the compiler can catch compile errors for you, bugs that can pass compilation checks and run are more insidious.
