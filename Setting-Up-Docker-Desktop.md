@@ -55,7 +55,7 @@ docker exec -it -w /workspace CS2030 /bin/bash
 Once inside, you can fire up Vim or Jshell and start coding, or compile and run your code with `javac` and `java`. Remember to save your files to /workspace so you can access it from outside the container, ** or your work might be lost ** when the container stops.
 
 To exit back out to the Command Prompt (Windows) or Terminal (Mac/Linux), you can just type `exit`.
- 
+
 ## After Rebooting
 
 After restarting your computer, just start Docker Desktop again and run the container again. You can then access the container with the `docker exec` command above.
