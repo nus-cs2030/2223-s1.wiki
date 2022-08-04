@@ -14,6 +14,14 @@ Open command prompt on Windows or Terminal on Mac and run the following:
 docker pull ghcr.io/nus-cs2030/cs2030:latest
 ```
 
+Here is what it looks like in Windows:
+<img src="images/OpeningCmd.png" alt="drawing" width="800"/>
+
+Here is what it looks like in Mac:
+
+<img src="images/mac-terminal.png" alt="drawing" width="800"/>
+<img src="images/mac-pull.png" alt="drawing" width="400"/>
+
 After the image has been pulled you should be able to see it in Docker Desktop under images:
 
 <img src="images/pulled-image.png" alt="drawing" width="800"/>
@@ -48,9 +56,13 @@ Once your container is running, you can enter its unix environment by opening up
 docker exec -it -w /workspace CS2030 /bin/bash
 ```
 
-<img src="images/OpeningCmd.png" alt="drawing" width="800"/>
+Here is what it looks like in Windows:
 
 <img src="images/CmdDockerExec.png" alt="drawing" width="800"/>
+
+Here is what it looks like in Mac:
+
+<img src="images/mac-exec.png" alt="drawing" width="400"/>
 
 Once inside, you can fire up Vim or Jshell and start coding, or compile and run your code with `javac` and `java`. Remember to save your files to /workspace so you can access it from outside the container, **or your work might be lost** when the container stops.
 
