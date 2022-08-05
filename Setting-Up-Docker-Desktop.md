@@ -14,12 +14,18 @@ Open command prompt on Windows or Terminal on Mac and run the following:
 docker pull ghcr.io/nus-cs2030/cs2030:latest
 ```
 
+Note you may need to login to the container registry on github with your github credentials. See the Windows screenshot below for example.
+
 Here is what it looks like in Windows:
+
 <img src="images/OpeningCmd.png" alt="drawing" width="800"/>
+
+<img src="images/windows-login-pull.png" alt="drawing" width="800">
 
 Here is what it looks like in Mac:
 
 <img src="images/mac-terminal.png" alt="drawing" width="800"/>
+
 <img src="images/mac-pull.png" alt="drawing" width="400"/>
 
 After the image has been pulled you should be able to see it in Docker Desktop under images:
