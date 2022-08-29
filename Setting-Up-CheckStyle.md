@@ -38,10 +38,10 @@ java -jar ./checkstyle-8.2-all.jar -c ./cs2030_checks.xml Point.java Circle.java
 Place the alias at the bottom of your `.bashrc` file or wherever you prefer.
 (If you are using `zsh`, replace `.bashrc` below with `.zshrc`.)
 
-```
 1. Edit .bashrc file in vim
+```
 vim ~/.bashrc
-
+```
 2a. To make checkstyle alias on all java files in the folder
 Add alias to anywhere in the file and save it (w!)
 ```
