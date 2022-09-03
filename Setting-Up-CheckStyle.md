@@ -5,9 +5,15 @@
 1. On your host machine, download the checkstyle-8.2-all.jar and the cs2030_checks.xml file to **the folder that is mounted to your docker container's `/workspace`**. 
 The following 2 commands below downloads the required files for Ubuntu terminal, Windows WSL, Mac terminal.
 ```
-wget http://www.comp.nus.edu.sg/~cs2030/checkstyle-8.2-all.jar
-wget http://www.comp.nus.edu.sg/~cs2030/cs2030_checks.xml
+wget https://www.comp.nus.edu.sg/~cs2030/checkstyle-8.2-all.jar
+wget https://www.comp.nus.edu.sg/~cs2030/cs2030_checks.xml
 ```
+Alternatively, using `curl`, if your machine does not have `wget` installed,
+```
+curl -o checkstyle-8.2-all.jar https://www.comp.nus.edu.sg/~cs2030/checkstyle-8.2-all.jar
+curl -o cs2030_checks.xml https://www.comp.nus.edu.sg/~cs2030/cs2030_checks.xml
+```
+
 
 You can also go to click the link to download and move the files manually to the right location.
 
