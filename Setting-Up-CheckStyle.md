@@ -17,19 +17,19 @@ You can also go to click the [link](https://github.com/nus-cs2030/2223-s1/blob/m
 3. In the container, to run the checkstyle command, execute the following command: 
 
 ```
-java -jar ./checkstyle-8.2-all.jar -c ./cs2030_checks.xml *.java 
+java -jar ./checkstyle-10.3.3-all.jar -c ./cs2030_checks.xml *.java 
 ```
 
 4. To run the checkstyle on specific files, execute the following command: 
 
 ```
-java -jar ./checkstyle-8.2-all.jar -c ./cs2030_checks.xml [YOUR_JAVA_FILES]
+java -jar ./checkstyle-10.3.3-all.jar -c ./cs2030_checks.xml [YOUR_JAVA_FILES]
 ```
 
 For example: 
 
 ```
-java -jar ./checkstyle-8.2-all.jar -c ./cs2030_checks.xml Point.java Circle.java Square.java 
+java -jar ./checkstyle-10.3.3-all.jar -c ./cs2030_checks.xml Point.java Circle.java Square.java 
 ```
 
 # Shortcut to run Checkstyle
@@ -46,13 +46,13 @@ vim ~/.bashrc
 2a. To make checkstyle alias on all java files in the folder
 Add alias to anywhere in the file and save it (w!)
 ```
-alias checkstyle="java -jar /[PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml *.java"
+alias checkstyle="java -jar /[PATH_TO_FOLDER]/checkstyle-10.3.3-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml *.java"
 ```
 
 ALTERNATIVE 2b. To make checkstyle alias on specific java file only
 Add alias to anywhere in the file and save it (w!)
 ```
-alias checkstyle="java -jar /[PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml"
+alias checkstyle="java -jar /[PATH_TO_FOLDER]/checkstyle-10.3.3-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml"
 ```
 
 3. Read and execute the file
