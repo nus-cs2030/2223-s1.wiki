@@ -7,10 +7,10 @@ The following commands below downloads the required files for Ubuntu terminal, W
 ```
 git clone https://github.com/nus-cs2030/2223-s1.git
 cp 2223-s1/checkstyle-10.3.3-all.jar <folder mounted on docker>
-cp 2223-s1/cs2030_checks.txt <folder mounted on docker>
+cp 2223-s1/cs2030_checks.xml <folder mounted on docker>
 ```
 
-You can also go to click the [link](https://github.com/nus-cs2030/2223-s1/blob/main/checkstyle-10.3.3-all.jar) to download and move the files manually to the right location.
+You can also go to click the [checkstyle link](https://github.com/nus-cs2030/2223-s1/blob/main/checkstyle-10.3.3-all.jar) and [styles xml link](https://github.com/nus-cs2030/2223-s1/blob/main/cs2030_checks.xml) to download and move the files manually to the right location.
 
 2. Start the docker container. In the container, make sure you place these 2 files in the **same directory** as your java files. 
 
