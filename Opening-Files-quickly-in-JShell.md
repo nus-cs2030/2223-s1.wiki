@@ -29,7 +29,7 @@ ls *.java | awk '$0="/open "$0' > temp.jsh
 Next, duplicate the lines:
 
 ```bash
-a=$(awk 'END{print NR}' list.txt); for run in {1..$a}; do cat temp.jsh >> importall.jsh; done; rm temp.jsh; unset a;
+a=$(awk 'END{print NR}' temp.jsh); for run in {1..$a}; do cat temp.jsh >> importall.jsh; done; rm temp.jsh; unset a;
 ```
 
 Finally, in JShell:
