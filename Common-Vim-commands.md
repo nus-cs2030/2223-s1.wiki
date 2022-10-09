@@ -1,27 +1,43 @@
-Indent all code in file: gg=G
+Go to the beginning of the current line: `0`
 
-Auto-complete: CTRL + p
+Go to the end of the current line: `$`
 
-undo: u
+Navigate to a particular line: `<line_num> + gg`
 
-redo: CTRL + r
+Indent all code in file: `gg=G`
 
-Delete a line: dd
+Auto-complete: `CTRL + p`
 
-Delete 5 lines: 5dd
+Undo: `u`
 
-Delete a character: x
+Redo: `CTRL + r`
 
-Copy a line: yy
+Delete a single word: `dw`
 
-Copy 5 lines: 5yy
+Delete from cursor to the end of the line: `d$`
 
-paste: p
+Delete the current line: `dd`
 
-Split the window horizontally: :sp
+Delete 5 lines: `5dd`
 
-Split the window vertically: :vsp
+Delete a single character: `x`
 
-Navigate between split windows: CTRL + w x2
+Copy the current line: `yy`
 
-Search and replace: :%s/<search-term>/<replace-term/g
+Copy 5 lines: `5yy`
+
+Paste: `p`
+
+Split the window horizontally: `:sp` or `CTRL + w + s`
+
+Split the window vertically: `:vsp`or `CTRL + w + v`
+
+Navigate between split windows: `CTRL + w x2`
+
+Navigate directionally between windows: `CTRL + [h/j/k/l]` or `CTRL + [↑/↓/←/→]`
+
+Search: `/<search-term>`
+
+Exit search: `/` + `ESC x2`
+
+Search and replace: `:%s/<search-term>/<replace-term/g`
