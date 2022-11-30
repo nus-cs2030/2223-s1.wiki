@@ -1,3 +1,13 @@
+## Exit Vim
+# Remember to hit the `Esc` key to be in command mode
+Method 1, save and exit Vim: `shift + z + z`
+Method 2, save and exit Vim: `wq!`
+
+## Commonly used keyboard shortcuts
+Insert Mode: `i`
+
+Command Mode: `Esc`
+
 Go to the beginning of the current line: `0`
 
 Go to the end of the current line: `$`
